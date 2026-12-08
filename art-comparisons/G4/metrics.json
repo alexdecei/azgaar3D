@@ -1,0 +1,16 @@
+{
+  "errors": [],
+  "metrics": [
+    {
+      "id": "a",
+      "calls": 18,
+      "triangles": 3213250
+    },
+    {
+      "id": "b",
+      "calls": 18,
+      "triangles": 3213250
+    }
+  ],
+  "note": "Même source/seed/caméras/lumière, géométrie terrestre et placements identiques ; couleurs océaniques baked. Logiciel SwiftShader ; pas de FPS matériel."
+}

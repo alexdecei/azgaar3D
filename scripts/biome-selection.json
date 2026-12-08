@@ -1,0 +1,402 @@
+[
+  {
+    "id": "conifer",
+    "name": "PineTree_1",
+    "category": "conifer",
+    "familyId": "conifer",
+    "height": 1.3,
+    "biomes": [
+      "taiga",
+      "temperate"
+    ],
+    "label": "Pins",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "conifer-b",
+    "name": "PineTree_3",
+    "category": "conifer",
+    "familyId": "conifer",
+    "height": 1.3,
+    "biomes": [
+      "taiga",
+      "temperate"
+    ],
+    "label": "PineTree_3",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "snow-pine",
+    "name": "PineTree_Snow_1",
+    "category": "conifer",
+    "familyId": "snow-pine",
+    "height": 1.3,
+    "biomes": [
+      "ice",
+      "taiga"
+    ],
+    "label": "Pins enneigés",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "deciduous",
+    "name": "CommonTree_1",
+    "category": "broadleaf",
+    "familyId": "deciduous",
+    "height": 1.25,
+    "biomes": [
+      "temperate",
+      "savanna",
+      "tropical"
+    ],
+    "label": "Feuillus",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "deciduous-b",
+    "name": "CommonTree_3",
+    "category": "broadleaf",
+    "familyId": "deciduous",
+    "height": 1.25,
+    "biomes": [
+      "temperate",
+      "savanna",
+      "tropical"
+    ],
+    "label": "CommonTree_3",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "birch",
+    "name": "BirchTree_1",
+    "category": "broadleaf",
+    "familyId": "birch",
+    "height": 1.3,
+    "biomes": [
+      "temperate",
+      "taiga"
+    ],
+    "label": "Bouleaux",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "snow-birch",
+    "name": "BirchTree_Snow_1",
+    "category": "broadleaf",
+    "familyId": "snow-birch",
+    "height": 1.3,
+    "biomes": [
+      "ice",
+      "taiga"
+    ],
+    "label": "Bouleaux enneigés",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "palm",
+    "name": "PalmTree_1",
+    "category": "broadleaf",
+    "familyId": "palm",
+    "height": 1.5,
+    "biomes": [
+      "tropical",
+      "wetland"
+    ],
+    "label": "Palmiers",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "palm-b",
+    "name": "PalmTree_3",
+    "category": "broadleaf",
+    "familyId": "palm",
+    "height": 1.5,
+    "biomes": [
+      "tropical",
+      "wetland"
+    ],
+    "label": "PalmTree_3",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "willow",
+    "name": "Willow_1",
+    "category": "broadleaf",
+    "familyId": "willow",
+    "height": 1.25,
+    "biomes": [
+      "wetland"
+    ],
+    "label": "Saules",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "cactus",
+    "name": "Cactus_1",
+    "category": "broadleaf",
+    "familyId": "cactus",
+    "height": 0.85,
+    "biomes": [
+      "desert",
+      "canyon"
+    ],
+    "label": "Cactus",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "cactus-b",
+    "name": "Cactus_3",
+    "category": "broadleaf",
+    "familyId": "cactus",
+    "height": 0.85,
+    "biomes": [
+      "desert",
+      "canyon"
+    ],
+    "label": "Cactus_3",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "dead-tree",
+    "name": "CommonTree_Dead_1",
+    "category": "broadleaf",
+    "familyId": "dead-tree",
+    "height": 1.1,
+    "biomes": [
+      "wasteland",
+      "canyon"
+    ],
+    "label": "Arbres morts",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "shrub",
+    "name": "Bush_1",
+    "category": "bush",
+    "familyId": "shrub",
+    "height": 0.38,
+    "biomes": [
+      "temperate",
+      "savanna",
+      "tropical",
+      "wetland"
+    ],
+    "label": "Buissons",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "snow-shrub",
+    "name": "Bush_Snow_1",
+    "category": "bush",
+    "familyId": "snow-shrub",
+    "height": 0.38,
+    "biomes": [
+      "ice",
+      "taiga"
+    ],
+    "label": "Buissons enneigés",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "tropical-plant",
+    "name": "Plant_1",
+    "category": "bush",
+    "familyId": "tropical-plant",
+    "height": 0.38,
+    "biomes": [
+      "tropical",
+      "wetland"
+    ],
+    "label": "Plantes tropicales",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "tropical-plant-b",
+    "name": "Plant_3",
+    "category": "bush",
+    "familyId": "tropical-plant",
+    "height": 0.38,
+    "biomes": [
+      "tropical",
+      "wetland"
+    ],
+    "label": "Plant_3",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "grass",
+    "name": "Grass_Short",
+    "category": "grass",
+    "familyId": "grass",
+    "height": 0.16,
+    "biomes": [
+      "temperate",
+      "taiga",
+      "wetland"
+    ],
+    "label": "Herbe courte",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "grass-b",
+    "name": "Grass_2",
+    "category": "grass",
+    "familyId": "grass",
+    "height": 0.2,
+    "biomes": [
+      "temperate",
+      "taiga",
+      "wetland"
+    ],
+    "label": "Grass_2",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "dry-grass",
+    "name": "Wheat",
+    "category": "grass",
+    "familyId": "dry-grass",
+    "height": 0.2,
+    "biomes": [
+      "savanna",
+      "desert",
+      "canyon"
+    ],
+    "label": "Herbe sèche",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "rock",
+    "name": "Rock_1",
+    "category": "rock",
+    "familyId": "rock",
+    "height": 0.5,
+    "biomes": [
+      "temperate",
+      "taiga",
+      "wasteland"
+    ],
+    "label": "Roches",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "rock-b",
+    "name": "Rock_3",
+    "category": "rock",
+    "familyId": "rock",
+    "height": 0.6,
+    "biomes": [
+      "temperate",
+      "taiga",
+      "wasteland"
+    ],
+    "label": "Rock_3",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "moss-rock",
+    "name": "Rock_Moss_2",
+    "category": "rock",
+    "familyId": "moss-rock",
+    "height": 0.5,
+    "biomes": [
+      "wetland",
+      "tropical"
+    ],
+    "label": "Roches moussues",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "snow-rock",
+    "name": "Rock_Snow_2",
+    "category": "rock",
+    "familyId": "snow-rock",
+    "height": 0.5,
+    "biomes": [
+      "ice",
+      "taiga"
+    ],
+    "label": "Roches enneigées",
+    "role": "nature",
+    "tint": null
+  },
+  {
+    "id": "sand-rock",
+    "name": "Rock_3",
+    "category": "rock",
+    "familyId": "sand-rock",
+    "height": 0.65,
+    "biomes": [
+      "desert"
+    ],
+    "label": "Roches sable",
+    "role": "nature",
+    "tint": "#ceb77d"
+  },
+  {
+    "id": "canyon-rock",
+    "name": "Rock_4",
+    "category": "rock",
+    "familyId": "canyon-rock",
+    "height": 1.8,
+    "biomes": [
+      "canyon"
+    ],
+    "label": "Grès de canyon",
+    "role": "nature",
+    "tint": "#b67a4e"
+  },
+  {
+    "id": "amazon-canopy",
+    "name": "CommonTree_1",
+    "category": "broadleaf",
+    "familyId": "amazon-canopy",
+    "height": 1.25,
+    "biomes": [
+      "tropical"
+    ],
+    "label": "Canopée amazonienne",
+    "role": "nature",
+    "purpose": "amazon-canopy",
+    "triangleBudget": 420,
+    "tint": null
+  },
+  {
+    "id": "amazon-canopy-b",
+    "name": "CommonTree_3",
+    "category": "broadleaf",
+    "familyId": "amazon-canopy",
+    "height": 1.25,
+    "biomes": [
+      "tropical"
+    ],
+    "label": "Canopée amazonienne",
+    "role": "nature",
+    "purpose": "amazon-canopy",
+    "triangleBudget": 420,
+    "tint": null
+  }
+]

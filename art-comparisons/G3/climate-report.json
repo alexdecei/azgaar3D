@@ -1,0 +1,18 @@
+{
+  "filename": "Mundokaï3 Full 2026-11-13-14-56.json",
+  "sha": "49d86373f4e21882069bf39449a995e2f2a59942ff27fd7d26d443ee568a0e00",
+  "gridSamples": 50008,
+  "packCells": 27646,
+  "mapping": "pack.cells[].g → grid.cells[].i → temp ; h pack conservée pour terre/eau",
+  "gridRange": [
+    -38,
+    29
+  ],
+  "landSamples": {
+    "known": 17623,
+    "missing": 0
+  },
+  "northernLandCold": 672,
+  "candidateSnow": "coverage clamp((2-temp)/8,0,1), à comparer ; neige d’altitude à combiner, aucun seuil validé",
+  "status": "Préparation G3 seulement ; aucune mutation source/terrain ou intégration artistique"
+}

@@ -1,0 +1,3 @@
+# Preserve exact Azgaar source bytes and their SHA-256 across platforms.
+reference/*.json -text
+reference/*.map -text

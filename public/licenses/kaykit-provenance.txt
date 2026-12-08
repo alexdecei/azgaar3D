@@ -1,0 +1,5 @@
+KayKit Forest Nature FREE 1.0 — Kay Lousberg
+https://kaylousberg.itch.io/kaykit-forest
+CC0-1.0, official Free download, 2026-11-13.
+Selected 14 models; see src/assets/kaykit-catalog.json.
+Converted from glTF+bin+shared forest_texture.png into standalone GLB (@gltf-transform/core MIT). Geometry, UVs and atlas preserved. Leaf-only desaturation is a manifest appearance parameter; trunks and rocks are not tinted.

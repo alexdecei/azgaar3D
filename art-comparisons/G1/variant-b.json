@@ -1,0 +1,18 @@
+{
+  "source": "Mundokaï3 Full 2026-11-13-14-56.json",
+  "sourceSha256": "49d86373f4e21882069bf39449a995e2f2a59942ff27fd7d26d443ee568a0e00",
+  "seed": 509389235,
+  "resolution": 320,
+  "verticalScale": 8,
+  "mountainStart": 1.4,
+  "mountainFull": 2.8,
+  "snowStart": 4.2,
+  "snowFull": 5.8,
+  "northernSnowV": 0.22,
+  "flatShading": true,
+  "exposure": 1.02,
+  "id": "B",
+  "label": "Grandes facettes",
+  "controlGridStride": 8,
+  "ridgeAmplitude": 0
+}

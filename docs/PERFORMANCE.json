@@ -1,0 +1,75 @@
+{
+  "measuredAt": "2026-11-13T22:16:52.725Z",
+  "environment": {
+    "platform": "win32",
+    "node": "v22.14.0",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11300H @ 3.10GHz"
+  },
+  "source": {
+    "file": "Mundokaï3 Full 2026-11-13-14-56.json",
+    "bytes": 35505800,
+    "sha256": "49d86373f4e21882069bf39449a995e2f2a59942ff27fd7d26d443ee568a0e00"
+  },
+  "parameters": {
+    "seed": 509389235,
+    "resolution": 320,
+    "verticalScale": 8,
+    "treeDensity": 0.58,
+    "treeScale": 0.25,
+    "regionLayer": "state",
+    "preset": "diorama-v2",
+    "landscapeStyle": "western-continent-v1",
+    "settlementFocus": "west",
+    "biomeStyle": "state-zones-v1",
+    "forestStyle": "compact",
+    "materialStyle": "olive-climate",
+    "waterStyle": "satin",
+    "settlementStyle": "medieval",
+    "surface": {
+      "version": 1,
+      "detail": 0.73,
+      "scale": 1.05,
+      "bump": 0.11,
+      "smoothness": 0.12,
+      "roughness": 0.71,
+      "waterDetail": 0.64,
+      "waterScale": 1.55,
+      "waterRoughness": 0.3,
+      "waterColor": "#19789f",
+      "exposure": 1.04,
+      "sunlight": 2.35,
+      "foliage": 0.38,
+      "artStyle": "storybook-v1",
+      "contact": 0.8,
+      "assetRoughness": 0.72
+    }
+  },
+  "timingsMs": {
+    "parse": 646,
+    "generate": 1160,
+    "export": 1258,
+    "import": 563
+  },
+  "scene": {
+    "nx": 321,
+    "nz": 149,
+    "terrainVertices": 47829,
+    "terrainTriangles": 94720,
+    "props": 5474,
+    "counts": {
+      "conifer": 1080,
+      "broadleaf": 3968,
+      "bush": 114,
+      "grass": 114,
+      "rock": 175
+    },
+    "registeredModels": 33,
+    "exportedModels": 32,
+    "locations": 1244,
+    "regions": 18,
+    "lakeCells": 210,
+    "zipBytes": 6018622
+  },
+  "fps": null,
+  "note": "Node CPU timings, one run; not a GPU benchmark. Browser QA uses SwiftShader and demand rendering, no representative hardware FPS measured."
+}

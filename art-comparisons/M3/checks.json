@@ -1,0 +1,48 @@
+{
+  "canonicalUnchanged": true,
+  "placementsChanged": true,
+  "settings": {
+    "version": 1,
+    "artStyle": "storybook-v1",
+    "contact": 0.8,
+    "assetRoughness": 0.72,
+    "detail": 0.73,
+    "scale": 1.05,
+    "bump": 0.11,
+    "smoothness": 0.12,
+    "roughness": 0.71,
+    "waterDetail": 0.64,
+    "waterScale": 1.55,
+    "waterRoughness": 0.3,
+    "waterColor": "#19789f",
+    "exposure": 1.04,
+    "sunlight": 2.35,
+    "foliage": 0.38
+  },
+  "metrics": [
+    {
+      "label": "before",
+      "calls": 18,
+      "triangles": 3164127,
+      "textures": 19,
+      "terrain": "triplanar-terrain-v1",
+      "water": "continuous-water-v1",
+      "coastalMesh": true,
+      "terrainVertices": 66518,
+      "oceanVertices": 4
+    },
+    {
+      "label": "after",
+      "calls": 18,
+      "triangles": 3622735,
+      "textures": 21,
+      "terrain": "triplanar-terrain-v1",
+      "water": "continuous-water-v1",
+      "coastalMesh": true,
+      "terrainVertices": 66518,
+      "oceanVertices": 4
+    }
+  ],
+  "errors": [],
+  "note": "Same source/seed/camera. SwiftShader; no hardware FPS claim."
+}

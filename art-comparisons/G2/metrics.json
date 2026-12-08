@@ -1,0 +1,42 @@
+{
+  "metrics": [
+    {
+      "id": "a",
+      "view": "global",
+      "calls": 33,
+      "triangles": 1954934
+    },
+    {
+      "id": "a",
+      "view": "detail",
+      "calls": 18,
+      "triangles": 1954814
+    },
+    {
+      "id": "a",
+      "view": "mountain",
+      "calls": 18,
+      "triangles": 1954814
+    },
+    {
+      "id": "b",
+      "view": "global",
+      "calls": 33,
+      "triangles": 3115552
+    },
+    {
+      "id": "b",
+      "view": "detail",
+      "calls": 18,
+      "triangles": 3115432
+    },
+    {
+      "id": "b",
+      "view": "mountain",
+      "calls": 18,
+      "triangles": 3115432
+    }
+  ],
+  "errors": [],
+  "note": "SwiftShader logiciel ; aucun FPS matériel revendiqué. Même terrain G1 validé, seed, source, caméra et lumière. Seule la continuité forestière change."
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+apps/reader/dist/
+test-results/
+playwright-report/
+*.log
+.tmp/
+public/sample-source.json
+examples/*.azd
+
+# Projets générés par les scénarios de comparaison ; recréables depuis la source
+art-comparisons/*/workshop.azd

@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "changed": {
+    "colors": "07613649e40398a63860079fceece77bc275e3f4bae4f8c43d24dff4aee4d47f",
+    "heights": "82af172a651b4395e39caf660425ac7e1eb982d71c90457885baa59d40568943",
+    "roughness": 0.4,
+    "waterVertices": 4,
+    "shader": "continuous-water-v1"
+  },
+  "painted": {
+    "colors": "b0196aa9f732e06074e5c3dddf6960cf093d952dd6c2d7d7c635d7e05cbdd45e",
+    "heights": "82af172a651b4395e39caf660425ac7e1eb982d71c90457885baa59d40568943",
+    "roughness": 0.4,
+    "waterVertices": 4,
+    "shader": "continuous-water-v1"
+  },
+  "errors": [],
+  "checks": [
+    "live controls",
+    "recipe saved and reloaded exactly",
+    "ground stroke",
+    "Undo/Redo",
+    "baked geography unchanged",
+    "independent reader shaders and navigation"
+  ]
+}

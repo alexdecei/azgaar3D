@@ -1,0 +1,41 @@
+{
+  "waterChoice": null,
+  "input": "examples/mundokai3.scene.zip",
+  "status": "Contrôle technique des symboles sur G3 ; aucun choix G4/G5",
+  "canonicalUnchanged": true,
+  "clicked": {
+    "sourceId": "388",
+    "sourceKind": "burg",
+    "name": "Zalargulukk"
+  },
+  "metrics": [
+    {
+      "view": "global",
+      "bodies": 900,
+      "roofs": 900
+    },
+    {
+      "view": "detail",
+      "bodies": 900,
+      "roofs": 900
+    },
+    {
+      "view": "mountain",
+      "bodies": 900,
+      "roofs": 900
+    },
+    {
+      "view": "settlement",
+      "bodies": 900,
+      "roofs": 900
+    }
+  ],
+  "rendering": {
+    "x": -0.0371330808377393,
+    "y": -0.010472062560056504,
+    "calls": 18,
+    "triangles": 3136516
+  },
+  "errors": [],
+  "note": "Glyphes procéduraux, pas des assets urbains détaillés ; SwiftShader, aucun FPS matériel."
+}

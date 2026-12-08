@@ -1,0 +1,522 @@
+[
+  {
+    "id": "conifer",
+    "label": "Conifères",
+    "category": "conifer",
+    "familyId": "conifer",
+    "path": "assets/kaykit/Tree_4_A_Color1.glb",
+    "sourceFile": "Tree_4_A_Color1.gltf",
+    "variant": "A",
+    "height": 1.5,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 5.274394989013672,
+      "sourcePivot": [
+        0.043667763471603394,
+        -0.34212493896484375,
+        -0.01750454306602478
+      ],
+      "scale": 0.2843928077294993
+    },
+    "triangles": 404,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "conifer-b",
+    "label": "Conifère B",
+    "category": "conifer",
+    "familyId": "conifer",
+    "path": "assets/kaykit/Tree_4_B_Color1.glb",
+    "sourceFile": "Tree_4_B_Color1.gltf",
+    "variant": "B",
+    "height": 1.5,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 6.942590951919556,
+      "sourcePivot": [
+        0.043759942054748535,
+        -0.3763887882232666,
+        -0.21125292778015137
+      ],
+      "scale": 0.21605766642283097
+    },
+    "triangles": 522,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "conifer-c",
+    "label": "Conifère C",
+    "category": "conifer",
+    "familyId": "conifer",
+    "path": "assets/kaykit/Tree_4_C_Color1.glb",
+    "sourceFile": "Tree_4_C_Color1.gltf",
+    "variant": "C",
+    "height": 1.5,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 10.774031221866608,
+      "sourcePivot": [
+        0.13667380809783936,
+        -0.3565221428871155,
+        -0.1127968430519104
+      ],
+      "scale": 0.13922365446237533
+    },
+    "triangles": 982,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "deciduous",
+    "label": "Feuillu arrondi",
+    "category": "broadleaf",
+    "familyId": "deciduous",
+    "path": "assets/kaykit/Tree_1_A_Color1.glb",
+    "sourceFile": "Tree_1_A_Color1.gltf",
+    "variant": "A",
+    "height": 1.3,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 4.160699158906937,
+      "sourcePivot": [
+        -0.3440943956375122,
+        -0.26131799817085266,
+        3.5762786865234375e-7
+      ],
+      "scale": 0.3124474878740151
+    },
+    "triangles": 530,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "deciduous-b",
+    "label": "Feuillu arrondi B",
+    "category": "broadleaf",
+    "familyId": "deciduous",
+    "path": "assets/kaykit/Tree_1_B_Color1.glb",
+    "sourceFile": "Tree_1_B_Color1.gltf",
+    "variant": "B",
+    "height": 1.3,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 4.929623603820801,
+      "sourcePivot": [
+        0.21389120817184448,
+        -0.3410367965698242,
+        4.76837158203125e-7
+      ],
+      "scale": 0.26371181746866224
+    },
+    "triangles": 636,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "broadleaf-wide",
+    "label": "Feuillu étalé",
+    "category": "broadleaf",
+    "familyId": "broadleaf-wide",
+    "path": "assets/kaykit/Tree_3_A_Color1.glb",
+    "sourceFile": "Tree_3_A_Color1.gltf",
+    "variant": "A",
+    "height": 1.2,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 3.506597548723221,
+      "sourcePivot": [
+        -0.005520045757293701,
+        -0.26131799817085266,
+        -1.1920928955078125e-7
+      ],
+      "scale": 0.3422120683444067
+    },
+    "triangles": 978,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "broadleaf-wide-b",
+    "label": "Feuillu étalé B",
+    "category": "broadleaf",
+    "familyId": "broadleaf-wide",
+    "path": "assets/kaykit/Tree_3_B_Color1.glb",
+    "sourceFile": "Tree_3_B_Color1.gltf",
+    "variant": "B",
+    "height": 1.2,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 4.352873802185059,
+      "sourcePivot": [
+        -0.02693164348602295,
+        -0.3410367965698242,
+        -1.1920928955078125e-7
+      ],
+      "scale": 0.27567994261575496
+    },
+    "triangles": 988,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "shrub",
+    "label": "Buissons",
+    "category": "bush",
+    "familyId": "shrub",
+    "path": "assets/kaykit/Bush_1_A_Color1.glb",
+    "sourceFile": "Bush_1_A_Color1.gltf",
+    "variant": "A",
+    "height": 0.42,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.2266534697264433,
+      "sourcePivot": [
+        1.4901161193847656e-8,
+        -0.0029310714453458786,
+        7.450580596923828e-9
+      ],
+      "scale": 1.8530490643135267
+    },
+    "triangles": 72,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "shrub-b",
+    "label": "Buisson étalé",
+    "category": "bush",
+    "familyId": "shrub",
+    "path": "assets/kaykit/Bush_3_A_Color1.glb",
+    "sourceFile": "Bush_3_A_Color1.gltf",
+    "variant": "A",
+    "height": 0.42,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.48526284098625183,
+      "sourcePivot": [
+        -2.9802322387695312e-8,
+        -0.025402218103408813,
+        2.9802322387695312e-8
+      ],
+      "scale": 0.8655103266229676
+    },
+    "triangles": 208,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "grass",
+    "label": "Touffes",
+    "category": "grass",
+    "familyId": "grass",
+    "path": "assets/kaykit/Grass_1_A_Color1.glb",
+    "sourceFile": "Grass_1_A_Color1.gltf",
+    "variant": "A",
+    "height": 0.2,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.559341449290514,
+      "sourcePivot": [
+        0.0000036582350730895996,
+        -0.019999999552965164,
+        -0.002499029040336609
+      ],
+      "scale": 0.35756334570535797
+    },
+    "triangles": 44,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "grass-b",
+    "label": "Touffes fines",
+    "category": "grass",
+    "familyId": "grass",
+    "path": "assets/kaykit/Grass_2_A_Color1.glb",
+    "sourceFile": "Grass_2_A_Color1.gltf",
+    "variant": "A",
+    "height": 0.2,
+    "groundOffset": 0,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9187565520405769,
+      "sourcePivot": [
+        0.000006128102540969849,
+        -0.03126681596040726,
+        -0.04722139239311218
+      ],
+      "scale": 0.21768552241156372
+    },
+    "triangles": 44,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack.",
+    "foliage": {
+      "saturation": 0.6,
+      "brightness": 0.92
+    }
+  },
+  {
+    "id": "rock",
+    "label": "Roche",
+    "category": "rock",
+    "familyId": "rock",
+    "path": "assets/kaykit/Rock_1_A_Color1.glb",
+    "sourceFile": "Rock_1_A_Color1.gltf",
+    "variant": "A",
+    "height": 0.42,
+    "groundOffset": -0.105,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.5402679443359375,
+      "sourcePivot": [
+        -0.030512109398841858,
+        0,
+        0
+      ],
+      "scale": 0.777392041121812
+    },
+    "triangles": 48,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack."
+  },
+  {
+    "id": "rock-b",
+    "label": "Roche haute",
+    "category": "rock",
+    "familyId": "rock",
+    "path": "assets/kaykit/Rock_1_D_Color1.glb",
+    "sourceFile": "Rock_1_D_Color1.gltf",
+    "variant": "D",
+    "height": 0.5,
+    "groundOffset": -0.125,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1.129973292350769,
+      "sourcePivot": [
+        0.07673625648021698,
+        0,
+        -0.04644075036048889
+      ],
+      "scale": 0.4424883343568343
+    },
+    "triangles": 84,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack."
+  },
+  {
+    "id": "rock-c",
+    "label": "Affleurement",
+    "category": "rock",
+    "familyId": "rock",
+    "path": "assets/kaykit/Rock_3_A_Color1.glb",
+    "sourceFile": "Rock_3_A_Color1.gltf",
+    "variant": "A",
+    "height": 0.6,
+    "groundOffset": -0.15,
+    "author": "Kay Lousberg",
+    "license": "CC0-1.0",
+    "licenseText": "KayKit : Forest Nature Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 29/04/2025 17:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory, but would be appreciated)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Joseph Preston\r\n\t- Leon Burkhardt\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Roger Boesch\r\n\t- Darren Laing\r\n\t- Magic Pig Games\r\n\t- Lennart Steinke\r\n\t- OWSC\r\n\t- tenthtonman\r\n\t- DM\r\n\t- Riley Peters\r\n\t- Ducain23\r\n\t- Leon Atkinson\r\n\t- gil\r\n\t- Sylvain MOTTER\r\n\t- Matheus Costa\r\n\t- flo-bit\r\n\t- Johnyy B\r\n\t- Jezzy Sukaemi\r\n\t- Guillaume B. Galindo\r\n\t- Martyn Rushton\r\n\t- Benjamin Russell\r\n\t- Lukas Goppold\r\n\t- estee\r\n\t- Arrow\r\n\t- Kinj\r\n\t- Alex\r\n\t- Rascaleuh\r\n\t- fooktu\r\n\t- Blip\r\n\t- Francisco Sevilano Asensi\r\n\t- Engo Baôco\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay\r\n\thttp://twitter.com/KayLousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-forest",
+    "pack": {
+      "name": "KayKit Forest Nature Pack",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2025-04-29"
+    },
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.858868807554245,
+      "sourcePivot": [
+        -0.05137312412261963,
+        -0.465302437543869,
+        -0.011160686612129211
+      ],
+      "scale": 0.6985933063614082
+    },
+    "triangles": 84,
+    "restrictions": "No EXTRA/SOURCE content. CC0; do not claim authorship or resell unchanged as an asset pack."
+  }
+]

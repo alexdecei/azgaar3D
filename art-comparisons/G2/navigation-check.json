@@ -1,0 +1,12 @@
+{
+  "result": "pass",
+  "fixture": "variant-b.scene.zip",
+  "checks": [
+    "studio import",
+    "detail bookmark",
+    "wheel zoom",
+    "return global",
+    "no pageerrors"
+  ],
+  "errors": []
+}

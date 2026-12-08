@@ -1,0 +1,4 @@
+Official FREE CC0 packs only. Quaternius nature replaces current KayKit nature. 28 nature + 2 MegaKit trees + 3 red medieval buildings. Blender conversion: bottom-center, one unit height, material colors baked as vertex colors; nature trees capped at700 triangles, accents250. MegaKit bark simplified, leaf cards retained and textures resized256px. No Draco/Meshopt/KTX2.
+https://quaternius.itch.io/150-lowpoly-nature-models
+https://kaylousberg.itch.io/kaykit-medieval-hexagon
+https://quaternius.itch.io/stylized-nature-megakit

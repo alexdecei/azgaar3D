@@ -1,0 +1,204 @@
+{
+  "canonicalUnchanged": true,
+  "defaultHoverAndSelection": true,
+  "placementsChanged": true,
+  "settings": {
+    "version": 1,
+    "artStyle": "storybook-v1",
+    "contact": 0.8,
+    "assetRoughness": 0.72,
+    "detail": 0.73,
+    "scale": 1.05,
+    "bump": 0.11,
+    "smoothness": 0.12,
+    "roughness": 0.71,
+    "waterDetail": 0.64,
+    "waterScale": 1.55,
+    "waterRoughness": 0.3,
+    "waterColor": "#19789f",
+    "exposure": 1.04,
+    "sunlight": 2.35,
+    "foliage": 0.38
+  },
+  "zones": [
+    {
+      "stateId": "1",
+      "label": "Principality of Krapji",
+      "biome": "tropical",
+      "uv": {
+        "u": 0.9438890139116201,
+        "v": 0.61961242205142
+      }
+    },
+    {
+      "stateId": "2",
+      "label": "Ulus of Khalhia",
+      "biome": "canyon",
+      "uv": {
+        "u": 0.3337093715583702,
+        "v": 0.41252919199241606
+      }
+    },
+    {
+      "stateId": "3",
+      "label": "Holy State of Zizin",
+      "biome": "temperate",
+      "uv": {
+        "u": 0.6739139266072655,
+        "v": 0.6890675681120881
+      }
+    },
+    {
+      "stateId": "4",
+      "label": "Kingdom of Vin",
+      "biome": "temperate",
+      "uv": {
+        "u": 0.6882808286202715,
+        "v": 0.3433704408376691
+      }
+    },
+    {
+      "stateId": "5",
+      "label": "Kingdom of Rosia",
+      "biome": "taiga",
+      "uv": {
+        "u": 0.8168681113939618,
+        "v": 0.31521471578248705
+      }
+    },
+    {
+      "stateId": "6",
+      "label": "Paramount Chiefdom of Zhizuh",
+      "biome": "taiga",
+      "uv": {
+        "u": 0.8142874524815831,
+        "v": 0.7895184963791511
+      }
+    },
+    {
+      "stateId": "7",
+      "label": "Kingdom of Khiz",
+      "biome": "desert",
+      "uv": {
+        "u": 0.8028436069887549,
+        "v": 0.561024769168299
+      }
+    },
+    {
+      "stateId": "8",
+      "label": "Kingdom of Rod",
+      "biome": "temperate",
+      "uv": {
+        "u": 0.30648672305836394,
+        "v": 0.7630159520559274
+      }
+    },
+    {
+      "stateId": "9",
+      "label": "Grand Duchy of Arius",
+      "biome": "temperate",
+      "uv": {
+        "u": 0.6785415918733684,
+        "v": 0.8016709962432935
+      }
+    },
+    {
+      "stateId": "10",
+      "label": "Tribe of Brukh",
+      "biome": "taiga",
+      "uv": {
+        "u": 0.4007630987149534,
+        "v": 0.8962433534445361
+      }
+    },
+    {
+      "stateId": "11",
+      "label": "Tribe of Kha",
+      "biome": "tropical",
+      "uv": {
+        "u": 0.37072714716648625,
+        "v": 0.6133965787089155
+      }
+    },
+    {
+      "stateId": "12",
+      "label": "Galan Horde",
+      "biome": "crimson",
+      "uv": {
+        "u": 0.22239324020127124,
+        "v": 0.7633828935135528
+      }
+    },
+    {
+      "stateId": "13",
+      "label": "Khanate of Ulagon",
+      "biome": "ice",
+      "uv": {
+        "u": 0.27324302725680816,
+        "v": 0.252190955062573
+      }
+    },
+    {
+      "stateId": "14",
+      "label": "Kingdom of Hergek",
+      "biome": "tropical",
+      "uv": {
+        "u": 0.8821632480281201,
+        "v": 0.48590110723319063
+      }
+    },
+    {
+      "stateId": "15",
+      "label": "Paramount Chiefdom of Yultoch",
+      "biome": "savanna",
+      "uv": {
+        "u": 0.2039772118468764,
+        "v": 0.5148637408538926
+      }
+    },
+    {
+      "stateId": "16",
+      "label": "Chiefdom of Nanar",
+      "biome": "wasteland",
+      "uv": {
+        "u": 0.2857619450934582,
+        "v": 0.6103363066366965
+      }
+    },
+    {
+      "stateId": "17",
+      "label": "Duchy of Gror",
+      "biome": "wetland",
+      "uv": {
+        "u": 0.9270028409090909,
+        "v": 0.4108727784170822
+      }
+    }
+  ],
+  "metrics": [
+    {
+      "label": "before",
+      "calls": 18,
+      "triangles": 3622735,
+      "textures": 21,
+      "terrain": "triplanar-terrain-v1",
+      "water": "continuous-water-v1",
+      "coastalMesh": true,
+      "terrainVertices": 66518,
+      "oceanVertices": 4
+    },
+    {
+      "label": "after",
+      "calls": 38,
+      "triangles": 3416249,
+      "textures": 18,
+      "terrain": "triplanar-terrain-v1",
+      "water": "continuous-water-v1",
+      "coastalMesh": true,
+      "terrainVertices": 66518,
+      "oceanVertices": 4
+    }
+  ],
+  "errors": [],
+  "note": "Same source/seed/camera. SwiftShader; no hardware FPS claim."
+}

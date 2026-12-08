@@ -1,0 +1,44 @@
+{
+  "status": "pass",
+  "actorCheck": {
+    "houses": false,
+    "removed": false,
+    "accents": true
+  },
+  "counts": {
+    "capital": 3,
+    "city": 8,
+    "village": 12
+  },
+  "overlay": {
+    "selected": "3",
+    "hovered": "4"
+  },
+  "changed": {
+    "colors": "d95ce4646048676f11e73600619cda601fa5e6bb6fa74f272d7f8747c1137861",
+    "heights": "1a9676ddb187c8d7175d95074276d99209663bf0fa94307da419a736661fbd57",
+    "roughness": 0.4,
+    "waterVertices": 4,
+    "shader": "continuous-water-v1"
+  },
+  "painted": {
+    "colors": "5762238397f2c7444ae06feb9c4fab889ddfab1455191228fb0258a6fde9c4bd",
+    "heights": "1a9676ddb187c8d7175d95074276d99209663bf0fa94307da419a736661fbd57",
+    "roughness": 0.4,
+    "waterVertices": 4,
+    "shader": "continuous-water-v1"
+  },
+  "errors": [],
+  "checks": [
+    "live controls",
+    "recipe saved and reloaded exactly",
+    "ground stroke",
+    "Undo/Redo",
+    "baked geography unchanged",
+    "independent reader shaders and navigation",
+    "hover overlay/name",
+    "persistent selected state/name",
+    "3/8/12 authored buildings",
+    "all exact author material controls"
+  ]
+}

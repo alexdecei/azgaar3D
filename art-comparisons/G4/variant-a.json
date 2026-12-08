@@ -1,0 +1,19 @@
+{
+  "id": "a",
+  "mode": "matte",
+  "label": "Eau mate nuancée",
+  "sha": "49d86373f4e21882069bf39449a995e2f2a59942ff27fd7d26d443ee568a0e00",
+  "parameters": {
+    "seed": 509389235,
+    "resolution": 320,
+    "verticalScale": 8,
+    "treeDensity": 0.58,
+    "treeScale": 0.32,
+    "regionLayer": "state",
+    "preset": "diorama-v2",
+    "forestStyle": "continuous",
+    "materialStyle": "olive-climate"
+  },
+  "status": "En attente de validation",
+  "common": "G1 abaissé, forêts B et palette olive G3 approuvés ; seule l’apparence de l’eau change (teinte, variation et rugosité), lumière identique"
+}

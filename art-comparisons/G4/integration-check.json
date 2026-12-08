@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "before": {
+    "colors": "07613649e40398a63860079fceece77bc275e3f4bae4f8c43d24dff4aee4d47f",
+    "heights": "82af172a651b4395e39caf660425ac7e1eb982d71c90457885baa59d40568943",
+    "water": "a7fe80f800f94bbb8c813a007a200d7b00c6be616b5709e89c6c52f3ce0f4901",
+    "roughness": 0.38
+  },
+  "painted": {
+    "colors": "b0196aa9f732e06074e5c3dddf6960cf093d952dd6c2d7d7c635d7e05cbdd45e",
+    "heights": "82af172a651b4395e39caf660425ac7e1eb982d71c90457885baa59d40568943",
+    "water": "a7fe80f800f94bbb8c813a007a200d7b00c6be616b5709e89c6c52f3ce0f4901",
+    "roughness": 0.38
+  },
+  "checks": [
+    "default water matches accepted baked colors",
+    "satin material",
+    "ground stroke",
+    "Undo/Redo exact buffers",
+    "water and heights preserved",
+    "Space pan does not paint"
+  ],
+  "errors": []
+}

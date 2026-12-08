@@ -1,0 +1,21 @@
+{
+  "id": "a",
+  "label": "Sauge et roche froide",
+  "meadow": "#8fa568",
+  "forest": "#69875b",
+  "stone": "#858a8d",
+  "sand": "#c8b789",
+  "sha": "49d86373f4e21882069bf39449a995e2f2a59942ff27fd7d26d443ee568a0e00",
+  "parameters": {
+    "seed": 509389235,
+    "resolution": 320,
+    "verticalScale": 8,
+    "treeDensity": 0.58,
+    "treeScale": 0.32,
+    "regionLayer": "state",
+    "preset": "diorama-v2",
+    "forestStyle": "continuous"
+  },
+  "status": "En attente de validation",
+  "common": "Même neige climatique/altitude, même G1 abaissé et forêts B approuvés ; seules les palettes sol/roche changent"
+}

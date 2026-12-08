@@ -1,0 +1,6 @@
+# Configuration de sous-agents du POC uniquement.
+# Ne verrouille ni modèle, ni clés, ni sandbox, ni politique d'approbation :
+# ces choix restent sous le contrôle du compte/de la session Codex.
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3

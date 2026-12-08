@@ -1,0 +1,5 @@
+Kenney Nature Kit 2.1 — Kenney (https://kenney.nl/assets/nature-kit)
+CC0 1.0 Universal
+Downloaded from official signed archive via download-link on 2026-11-13.
+Selected: tree_pineTallA_detailed, tree_detailed, tree_oak_fall, rock_largeA.
+Original GLB files; runtime scale/pivot normalization, matte materials and per-material pastoral palette stored in manifest.

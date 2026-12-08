@@ -1,0 +1,1219 @@
+[
+  {
+    "id": "conifer",
+    "category": "conifer",
+    "familyId": "conifer",
+    "height": 1.3,
+    "biomes": [
+      "taiga",
+      "temperate"
+    ],
+    "label": "Pins",
+    "role": "nature",
+    "path": "assets/quaternius/conifer.glb",
+    "sourceFile": "PineTree_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1.0000123977661133,
+      "sourcePivot": [
+        0.0009515285491943359,
+        0,
+        0.00044867396354675293
+      ],
+      "scale": 1.2999838831038664
+    }
+  },
+  {
+    "id": "conifer-b",
+    "category": "conifer",
+    "familyId": "conifer",
+    "height": 1.3,
+    "biomes": [
+      "taiga",
+      "temperate"
+    ],
+    "label": "PineTree_3",
+    "role": "nature",
+    "path": "assets/quaternius/conifer-b.glb",
+    "sourceFile": "PineTree_3.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1.0006531476974487,
+      "sourcePivot": [
+        0.00005544722080230713,
+        0,
+        0.00043633580207824707
+      ],
+      "scale": 1.2991514622138178
+    }
+  },
+  {
+    "id": "snow-pine",
+    "category": "conifer",
+    "familyId": "snow-pine",
+    "height": 1.3,
+    "biomes": [
+      "ice",
+      "taiga"
+    ],
+    "label": "Pins enneigés",
+    "role": "nature",
+    "path": "assets/quaternius/snow-pine.glb",
+    "sourceFile": "PineTree_Snow_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1.0000123977661133,
+      "sourcePivot": [
+        0.0009515285491943359,
+        0,
+        0.00044867396354675293
+      ],
+      "scale": 1.2999838831038664
+    }
+  },
+  {
+    "id": "deciduous",
+    "category": "broadleaf",
+    "familyId": "deciduous",
+    "height": 1.25,
+    "biomes": [
+      "temperate",
+      "savanna",
+      "tropical"
+    ],
+    "label": "Feuillus",
+    "role": "nature",
+    "path": "assets/quaternius/deciduous.glb",
+    "sourceFile": "CommonTree_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9980338970199227,
+      "sourcePivot": [
+        0,
+        0.0019661029800772667,
+        0
+      ],
+      "scale": 1.2524624701950855
+    }
+  },
+  {
+    "id": "deciduous-b",
+    "category": "broadleaf",
+    "familyId": "deciduous",
+    "height": 1.25,
+    "biomes": [
+      "temperate",
+      "savanna",
+      "tropical"
+    ],
+    "label": "CommonTree_3",
+    "role": "nature",
+    "path": "assets/quaternius/deciduous-b.glb",
+    "sourceFile": "CommonTree_3.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9955905587412417,
+      "sourcePivot": [
+        0,
+        0.0012434213422238827,
+        0
+      ],
+      "scale": 1.2555362131802623
+    }
+  },
+  {
+    "id": "birch",
+    "category": "broadleaf",
+    "familyId": "birch",
+    "height": 1.3,
+    "biomes": [
+      "temperate",
+      "taiga"
+    ],
+    "label": "Bouleaux",
+    "role": "nature",
+    "path": "assets/quaternius/birch.glb",
+    "sourceFile": "BirchTree_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9984832997756092,
+      "sourcePivot": [
+        0,
+        4.3343612032842316e-10,
+        0
+      ],
+      "scale": 1.3019747053277217
+    }
+  },
+  {
+    "id": "snow-birch",
+    "category": "broadleaf",
+    "familyId": "snow-birch",
+    "height": 1.3,
+    "biomes": [
+      "ice",
+      "taiga"
+    ],
+    "label": "Bouleaux enneigés",
+    "role": "nature",
+    "path": "assets/quaternius/snow-birch.glb",
+    "sourceFile": "BirchTree_Snow_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9986049528607022,
+      "sourcePivot": [
+        0,
+        4.283298715712647e-10,
+        0
+      ],
+      "scale": 1.3018160948189692
+    }
+  },
+  {
+    "id": "palm",
+    "category": "broadleaf",
+    "familyId": "palm",
+    "height": 1.5,
+    "biomes": [
+      "tropical",
+      "wetland"
+    ],
+    "label": "Palmiers",
+    "role": "nature",
+    "path": "assets/quaternius/palm.glb",
+    "sourceFile": "PalmTree_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1.0009149312973022,
+      "sourcePivot": [
+        -0.00020042061805725098,
+        0,
+        0.000467836856842041
+      ],
+      "scale": 1.4986288575551825
+    }
+  },
+  {
+    "id": "palm-b",
+    "category": "broadleaf",
+    "familyId": "palm",
+    "height": 1.5,
+    "biomes": [
+      "tropical",
+      "wetland"
+    ],
+    "label": "PalmTree_3",
+    "role": "nature",
+    "path": "assets/quaternius/palm-b.glb",
+    "sourceFile": "PalmTree_3.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9999999403953552,
+      "sourcePivot": [
+        -0.0004750490188598633,
+        0,
+        0.00037641823291778564
+      ],
+      "scale": 1.5000000894069725
+    }
+  },
+  {
+    "id": "willow",
+    "category": "broadleaf",
+    "familyId": "willow",
+    "height": 1.25,
+    "biomes": [
+      "wetland"
+    ],
+    "label": "Saules",
+    "role": "nature",
+    "path": "assets/quaternius/willow.glb",
+    "sourceFile": "Willow_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9986995452730727,
+      "sourcePivot": [
+        0,
+        5.872178299171082e-10,
+        -0.0015595853328704834
+      ],
+      "scale": 1.2516276851394927
+    }
+  },
+  {
+    "id": "cactus",
+    "category": "broadleaf",
+    "familyId": "cactus",
+    "height": 0.85,
+    "biomes": [
+      "desert",
+      "canyon"
+    ],
+    "label": "Cactus",
+    "role": "nature",
+    "path": "assets/quaternius/cactus.glb",
+    "sourceFile": "Cactus_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 434,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1,
+      "sourcePivot": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.85
+    }
+  },
+  {
+    "id": "cactus-b",
+    "category": "broadleaf",
+    "familyId": "cactus",
+    "height": 0.85,
+    "biomes": [
+      "desert",
+      "canyon"
+    ],
+    "label": "Cactus_3",
+    "role": "nature",
+    "path": "assets/quaternius/cactus-b.glb",
+    "sourceFile": "Cactus_3.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 416,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1,
+      "sourcePivot": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.85
+    }
+  },
+  {
+    "id": "dead-tree",
+    "category": "broadleaf",
+    "familyId": "dead-tree",
+    "height": 1.1,
+    "biomes": [
+      "wasteland",
+      "canyon"
+    ],
+    "label": "Arbres morts",
+    "role": "nature",
+    "path": "assets/quaternius/dead-tree.glb",
+    "sourceFile": "CommonTree_Dead_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 700,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9951868305797689,
+      "sourcePivot": [
+        0.0006443336606025696,
+        0.0004892696742899716,
+        0.00009767711162567139
+      ],
+      "scale": 1.1053200928705718
+    }
+  },
+  {
+    "id": "shrub",
+    "category": "bush",
+    "familyId": "shrub",
+    "height": 0.38,
+    "biomes": [
+      "temperate",
+      "savanna",
+      "tropical",
+      "wetland"
+    ],
+    "label": "Buissons",
+    "role": "nature",
+    "path": "assets/quaternius/shrub.glb",
+    "sourceFile": "Bush_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 250,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1,
+      "sourcePivot": [
+        -0.00017464160919189453,
+        0,
+        0
+      ],
+      "scale": 0.38
+    }
+  },
+  {
+    "id": "snow-shrub",
+    "category": "bush",
+    "familyId": "snow-shrub",
+    "height": 0.38,
+    "biomes": [
+      "ice",
+      "taiga"
+    ],
+    "label": "Buissons enneigés",
+    "role": "nature",
+    "path": "assets/quaternius/snow-shrub.glb",
+    "sourceFile": "Bush_Snow_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 250,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9898384809494019,
+      "sourcePivot": [
+        -0.005839109420776367,
+        0,
+        0
+      ],
+      "scale": 0.38390101750289973
+    }
+  },
+  {
+    "id": "tropical-plant",
+    "category": "bush",
+    "familyId": "tropical-plant",
+    "height": 0.38,
+    "biomes": [
+      "tropical",
+      "wetland"
+    ],
+    "label": "Plantes tropicales",
+    "role": "nature",
+    "path": "assets/quaternius/tropical-plant.glb",
+    "sourceFile": "Plant_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 250,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9954202771186829,
+      "sourcePivot": [
+        -0.00008207559585571289,
+        0,
+        -0.005733519792556763
+      ],
+      "scale": 0.3817483014309674
+    }
+  },
+  {
+    "id": "tropical-plant-b",
+    "category": "bush",
+    "familyId": "tropical-plant",
+    "height": 0.38,
+    "biomes": [
+      "tropical",
+      "wetland"
+    ],
+    "label": "Plant_3",
+    "role": "nature",
+    "path": "assets/quaternius/tropical-plant-b.glb",
+    "sourceFile": "Plant_3.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 250,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.996645150484909,
+      "sourcePivot": [
+        -0.0014743804931640625,
+        3.597117768094904e-7,
+        -0.0020406246185302734
+      ],
+      "scale": 0.3812791341182108
+    }
+  },
+  {
+    "id": "grass",
+    "category": "grass",
+    "familyId": "grass",
+    "height": 0.16,
+    "biomes": [
+      "temperate",
+      "taiga",
+      "wetland"
+    ],
+    "label": "Herbe courte",
+    "role": "nature",
+    "path": "assets/quaternius/grass.glb",
+    "sourceFile": "Grass_Short.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 192,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1,
+      "sourcePivot": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.16
+    }
+  },
+  {
+    "id": "grass-b",
+    "category": "grass",
+    "familyId": "grass",
+    "height": 0.2,
+    "biomes": [
+      "temperate",
+      "taiga",
+      "wetland"
+    ],
+    "label": "Grass_2",
+    "role": "nature",
+    "path": "assets/quaternius/grass-b.glb",
+    "sourceFile": "Grass_2.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 192,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9999999403953552,
+      "sourcePivot": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.20000001192092967
+    }
+  },
+  {
+    "id": "dry-grass",
+    "category": "grass",
+    "familyId": "dry-grass",
+    "height": 0.2,
+    "biomes": [
+      "savanna",
+      "desert",
+      "canyon"
+    ],
+    "label": "Herbe sèche",
+    "role": "nature",
+    "path": "assets/quaternius/dry-grass.glb",
+    "sourceFile": "Wheat.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 250,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1,
+      "sourcePivot": [
+        0.002018474042415619,
+        0,
+        -0.0027884244918823242
+      ],
+      "scale": 0.2
+    }
+  },
+  {
+    "id": "rock",
+    "category": "rock",
+    "familyId": "rock",
+    "height": 0.5,
+    "biomes": [
+      "temperate",
+      "taiga",
+      "wasteland"
+    ],
+    "label": "Roches",
+    "role": "nature",
+    "path": "assets/quaternius/rock.glb",
+    "sourceFile": "Rock_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 70,
+    "groundOffset": -0.1,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1,
+      "sourcePivot": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.5
+    }
+  },
+  {
+    "id": "rock-b",
+    "category": "rock",
+    "familyId": "rock",
+    "height": 0.6,
+    "biomes": [
+      "temperate",
+      "taiga",
+      "wasteland"
+    ],
+    "label": "Rock_3",
+    "role": "nature",
+    "path": "assets/quaternius/rock-b.glb",
+    "sourceFile": "Rock_3.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 72,
+    "groundOffset": -0.12,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1,
+      "sourcePivot": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.6
+    }
+  },
+  {
+    "id": "moss-rock",
+    "category": "rock",
+    "familyId": "moss-rock",
+    "height": 0.5,
+    "biomes": [
+      "wetland",
+      "tropical"
+    ],
+    "label": "Roches moussues",
+    "role": "nature",
+    "path": "assets/quaternius/moss-rock.glb",
+    "sourceFile": "Rock_Moss_2.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 78,
+    "groundOffset": -0.1,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1,
+      "sourcePivot": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.5
+    }
+  },
+  {
+    "id": "snow-rock",
+    "category": "rock",
+    "familyId": "snow-rock",
+    "height": 0.5,
+    "biomes": [
+      "ice",
+      "taiga"
+    ],
+    "label": "Roches enneigées",
+    "role": "nature",
+    "path": "assets/quaternius/snow-rock.glb",
+    "sourceFile": "Rock_Snow_2.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 118,
+    "groundOffset": -0.1,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1,
+      "sourcePivot": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.5
+    }
+  },
+  {
+    "id": "sand-rock",
+    "category": "rock",
+    "familyId": "sand-rock",
+    "height": 0.65,
+    "biomes": [
+      "desert"
+    ],
+    "label": "Roches sable",
+    "role": "nature",
+    "path": "assets/quaternius/sand-rock.glb",
+    "sourceFile": "Rock_3.blend",
+    "restrictions": "CC0 sandstone color variant derived from the source model.",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 72,
+    "groundOffset": -0.13,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1,
+      "sourcePivot": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.65
+    }
+  },
+  {
+    "id": "canyon-rock",
+    "category": "rock",
+    "familyId": "canyon-rock",
+    "height": 1.8,
+    "biomes": [
+      "canyon"
+    ],
+    "label": "Grès de canyon",
+    "role": "nature",
+    "path": "assets/quaternius/canyon-rock.glb",
+    "sourceFile": "Rock_4.blend",
+    "restrictions": "CC0 sandstone color variant derived from the source model.",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 128,
+    "groundOffset": -0.36000000000000004,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9999999403953552,
+      "sourcePivot": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.8000001072883671
+    }
+  },
+  {
+    "id": "amazon-canopy",
+    "category": "broadleaf",
+    "familyId": "amazon-canopy",
+    "height": 1.25,
+    "biomes": [
+      "tropical"
+    ],
+    "label": "Canopée amazonienne",
+    "role": "nature",
+    "purpose": "amazon-canopy",
+    "path": "assets/quaternius/amazon-canopy.glb",
+    "sourceFile": "CommonTree_1.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 420,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.997802740894258,
+      "sourcePivot": [
+        1.4901161193847656e-8,
+        0.0030757123604416847,
+        -2.9802322387695312e-8
+      ],
+      "scale": 1.252752622106165
+    }
+  },
+  {
+    "id": "amazon-canopy-b",
+    "category": "broadleaf",
+    "familyId": "amazon-canopy",
+    "height": 1.25,
+    "biomes": [
+      "tropical"
+    ],
+    "label": "Canopée amazonienne",
+    "role": "nature",
+    "purpose": "amazon-canopy",
+    "path": "assets/quaternius/amazon-canopy-b.glb",
+    "sourceFile": "CommonTree_3.blend",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/150-lowpoly-nature-models",
+    "license": "CC0-1.0",
+    "licenseText": "------------------------------------------------------\r\nLowPoly Models by @Quaternius\r\nConsider supporting me on Patreon, even $1 helps me a lot!\r\n\r\nhttps://www.patreon.com/quaternius\r\n-------------------------------------------------------\r\n\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n",
+    "pack": {
+      "name": "Ultimate Nature Pack",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 418,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.9948229105211794,
+      "sourcePivot": [
+        0.0003066733479499817,
+        0.0012434213422238827,
+        0.0003606751561164856
+      ],
+      "scale": 1.256505039017583
+    }
+  },
+  {
+    "id": "crimson-tree",
+    "label": "Arbres pourpres",
+    "category": "broadleaf",
+    "familyId": "crimson-tree",
+    "role": "nature",
+    "biomes": [
+      "crimson"
+    ],
+    "height": 1.3,
+    "path": "assets/quaternius/crimson-tree.glb",
+    "sourceFile": "CommonTree_1.gltf",
+    "restrictions": "MegaKit Standard only. Leaf RGB interpreted as crimson by the portable viewer; alpha/normal maps and bark preserved.",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/stylized-nature-megakit",
+    "license": "CC0-1.0",
+    "licenseText": "This is the standard FREE version of the Stylized Nature MegaKit, which only contains \r\na portion of the models (68/116). You can buy the PRO version which has all the models,\r\nor the SOURCE version which has all the models and also includes Unity(URP), Unreal Engine and Godot projects\r\nwith the stylized shader already set up.\r\n\r\nYou can get the other versions from the website https://quaternius.com\r\n\r\n-------------------------------------------------------\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n------------------------------------------------------\r\nModels by @Quaternius\r\nConsider supporting me on Patreon!\r\n\r\nhttps://www.patreon.com/quaternius\r\n\r\n-------------------------------------------------------\r\nJoin the Discord Server:\r\nhttps://discord.gg/vJqnRUYRfT\r\n",
+    "pack": {
+      "name": "Stylized Nature MegaKit Standard",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 2787,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1.0062532452866435,
+      "sourcePivot": [
+        0,
+        -0.0062533048912882805,
+        0
+      ],
+      "scale": 1.2919212992249076
+    }
+  },
+  {
+    "id": "crimson-tree-b",
+    "label": "Arbres pourpres",
+    "category": "broadleaf",
+    "familyId": "crimson-tree",
+    "role": "nature",
+    "biomes": [
+      "crimson"
+    ],
+    "height": 1.3,
+    "path": "assets/quaternius/crimson-tree-b.glb",
+    "sourceFile": "TwistedTree_1.gltf",
+    "restrictions": "MegaKit Standard only. Leaf RGB interpreted as crimson by the portable viewer; alpha/normal maps and bark preserved.",
+    "author": "Quaternius",
+    "source": "https://quaternius.itch.io/stylized-nature-megakit",
+    "license": "CC0-1.0",
+    "licenseText": "This is the standard FREE version of the Stylized Nature MegaKit, which only contains \r\na portion of the models (68/116). You can buy the PRO version which has all the models,\r\nor the SOURCE version which has all the models and also includes Unity(URP), Unreal Engine and Godot projects\r\nwith the stylized shader already set up.\r\n\r\nYou can get the other versions from the website https://quaternius.com\r\n\r\n-------------------------------------------------------\r\nLicense:\r\nCC0 1.0 Universal (CC0 1.0) \r\nPublic Domain Dedication\r\nhttps://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n------------------------------------------------------\r\nModels by @Quaternius\r\nConsider supporting me on Patreon!\r\n\r\nhttps://www.patreon.com/quaternius\r\n\r\n-------------------------------------------------------\r\nJoin the Discord Server:\r\nhttps://discord.gg/vJqnRUYRfT\r\n",
+    "pack": {
+      "name": "Stylized Nature MegaKit Standard",
+      "version": "download-2026-11-13",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 3870,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1.0140454694628716,
+      "sourcePivot": [
+        0,
+        -0.014045469462871552,
+        0
+      ],
+      "scale": 1.2819937952965712
+    }
+  },
+  {
+    "id": "medieval-capital",
+    "label": "Capitale · château rouge",
+    "category": "custom",
+    "familyId": "medieval-capital",
+    "role": "capital",
+    "height": 0.9,
+    "path": "assets/medieval/building_castle_red.glb",
+    "sourceFile": "building_castle_red.gltf",
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0-1.0",
+    "licenseText": "\t\r\n\r\n\tKayKit : Medieval Hexagon Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 26/04/2024 12:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Eric Allamby\r\n\t- Joseph Preston\r\n\t- Alexander Würfl\r\n\t- Danielle Smith\r\n\t- 7dg2s\r\n\t- Leon Burkhardt\r\n\t- PSYLESS\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Rudolf Bouzek\r\n\r\n\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay",
+    "pack": {
+      "name": "KayKit Medieval Hexagon Pack FREE",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 5659,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 3.97920560836792,
+      "sourcePivot": [
+        -2.9802322387695312e-8,
+        0,
+        0
+      ],
+      "scale": 0.22617579702526028
+    }
+  },
+  {
+    "id": "medieval-city",
+    "label": "Ville · tir à l’arc rouge",
+    "category": "custom",
+    "familyId": "medieval-city",
+    "role": "city",
+    "height": 0.6,
+    "path": "assets/medieval/building_archeryrange_red.glb",
+    "sourceFile": "building_archeryrange_red.gltf",
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0-1.0",
+    "licenseText": "\t\r\n\r\n\tKayKit : Medieval Hexagon Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 26/04/2024 12:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Eric Allamby\r\n\t- Joseph Preston\r\n\t- Alexander Würfl\r\n\t- Danielle Smith\r\n\t- 7dg2s\r\n\t- Leon Burkhardt\r\n\t- PSYLESS\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Rudolf Bouzek\r\n\r\n\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay",
+    "pack": {
+      "name": "KayKit Medieval Hexagon Pack FREE",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 3819,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 1.7917345762252808,
+      "sourcePivot": [
+        0.03531992435455322,
+        0,
+        -0.09805828332901001
+      ],
+      "scale": 0.33487102831047894
+    }
+  },
+  {
+    "id": "medieval-village",
+    "label": "Village · petite maison rouge",
+    "category": "custom",
+    "familyId": "medieval-village",
+    "role": "village",
+    "height": 0.35,
+    "path": "assets/medieval/building_home_A_red.glb",
+    "sourceFile": "building_home_A_red.gltf",
+    "author": "Kay Lousberg",
+    "source": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+    "license": "CC0-1.0",
+    "licenseText": "\t\r\n\r\n\tKayKit : Medieval Hexagon Pack (1.0)\r\n\r\n\tCreated/distributed by Kay Lousberg (www.kaylousberg.com)\r\n\tCreation date: 26/04/2024 12:00\r\n\r\n\t\t\t------------------------------\r\n\r\n\tLicense: (Creative Commons Zero, CC0)\r\n\thttp://creativecommons.org/publicdomain/zero/1.0/\r\n\r\n\tThis content is free to use in personal, educational and commercial projects.\r\n\r\n\tSupport me by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory)\r\n\r\n\t\t\t------------------------------\r\n\r\n\tThis asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy EXTRA or SOURCE packs on itch.io.\r\n\r\n\tAnd a big, special thank you to my Super Supporters on Patreon:\r\n\r\n\t- Brian McBarron\r\n\t- Silva\r\n\t- Eric Allamby\r\n\t- Joseph Preston\r\n\t- Alexander Würfl\r\n\t- Danielle Smith\r\n\t- 7dg2s\r\n\t- Leon Burkhardt\r\n\t- PSYLESS\r\n\t- NickyBHobbying\r\n\t- Emilia\r\n\t- Rudolf Bouzek\r\n\r\n\r\n\r\n\t\t\t------------------------------\r\n\r\n\r\n\tPatreon:  http://patreon.com/kaylousberg\r\n\r\n\tFollow here for updates:\r\n\thttp://twitter.com/KayLousberg\r\n\thttps://mastodon.gamedev.place/@Kay",
+    "pack": {
+      "name": "KayKit Medieval Hexagon Pack FREE",
+      "version": "1.0",
+      "tier": "FREE",
+      "date": "2026-11-13"
+    },
+    "triangles": 1011,
+    "groundOffset": 0,
+    "normalization": {
+      "pivot": "bottom-center",
+      "upAxis": "Y",
+      "sourceHeight": 0.930000147223474,
+      "sourcePivot": [
+        -2.9802322387695312e-8,
+        -2.086162709247219e-8,
+        -0.04182574152946472
+      ],
+      "scale": 0.3763440264444355
+    }
+  }
+]

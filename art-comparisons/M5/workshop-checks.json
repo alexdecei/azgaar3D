@@ -1,0 +1,48 @@
+{
+  "status": "pass",
+  "actorCheck": {
+    "houses": false,
+    "removed": false,
+    "accents": true
+  },
+  "counts": {
+    "capital": 3,
+    "city": 8,
+    "village": 12
+  },
+  "overlay": {
+    "selected": "15",
+    "hovered": "13"
+  },
+  "changed": {
+    "colors": "52dac5e58ab03842d711eb33be7f8422ea65894a7cbc95dce5f7c9ae6a4fa45e",
+    "heights": "1a9676ddb187c8d7175d95074276d99209663bf0fa94307da419a736661fbd57",
+    "roughness": 0.4,
+    "waterVertices": 4,
+    "shader": "continuous-water-v1"
+  },
+  "painted": {
+    "colors": "607c1a14aba96eb0a22184878c3e4cd65e95eb0bd49c05e38b749e542f7e6bbf",
+    "heights": "1a9676ddb187c8d7175d95074276d99209663bf0fa94307da419a736661fbd57",
+    "roughness": 0.4,
+    "waterVertices": 4,
+    "shader": "continuous-water-v1"
+  },
+  "errors": [],
+  "checks": [
+    "live controls",
+    "recipe saved and reloaded exactly",
+    "ground stroke",
+    "Undo/Redo",
+    "baked geography unchanged",
+    "independent reader shaders and navigation",
+    "hover overlay/name",
+    "persistent selected state/name",
+    "3/8/12 authored buildings",
+    "all exact author material controls",
+    "western focus / global camera bookmarks",
+    "western landscape recipe saved in project",
+    "visual masks / reports / focus survive SceneBundle export",
+    "selected Yultoch Amazon summary"
+  ]
+}
